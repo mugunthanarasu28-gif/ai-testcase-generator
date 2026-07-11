@@ -4,6 +4,10 @@ from app.database.init_db import create_tables
 from app.database.database import SessionLocal
 from app.service.ingestion import load_requirements
 from app.routers.requirements import router as requirement_router
+from app.routers import selections
+from app.routers import llm
+
+
 
 app = FastAPI(
     title="AI Test Case Generator API",
@@ -12,6 +16,8 @@ app = FastAPI(
 )
 
 app.include_router(requirement_router)
+app.include_router(selections.router)
+app.include_router(llm.router)
 
 
 @app.on_event("startup")
