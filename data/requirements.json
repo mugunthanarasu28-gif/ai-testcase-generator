@@ -1,0 +1,182 @@
+[
+  {
+    "id": "REQ-001",
+    "category": "Patient",
+    "priority": "Medium",
+    "text": "The system shall allow users to log in using email and password."
+  },
+  {
+    "id": "REQ-002",
+    "category": "Alerts",
+    "priority": "High",
+    "text": "The system shall lock account after five failed login attempts."
+  },
+  {
+    "id": "REQ-003",
+    "category": "Reports",
+    "priority": "Critical",
+    "text": "The system shall support password reset through email."
+  },
+  {
+    "id": "REQ-004",
+    "category": "Compliance",
+    "priority": "Low",
+    "text": "The system shall record daily blood glucose readings."
+  },
+  {
+    "id": "REQ-005",
+    "category": "Roles",
+    "priority": "Medium",
+    "text": "The system shall reject glucose values outside 20-600 mg/dL."
+  },
+  {
+    "id": "REQ-006",
+    "category": "Dashboard",
+    "priority": "High",
+    "text": "The system shall notify caregiver for critical readings."
+  },
+  {
+    "id": "REQ-007",
+    "category": "Audit",
+    "priority": "Critical",
+    "text": "The system shall display 7-day trend chart."
+  },
+  {
+    "id": "REQ-008",
+    "category": "Authentication",
+    "priority": "Low",
+    "text": "The system shall export history as PDF."
+  },
+  {
+    "id": "REQ-009",
+    "category": "Patient",
+    "priority": "Medium",
+    "text": "The system shall support multiple caregivers."
+  },
+  {
+    "id": "REQ-010",
+    "category": "Alerts",
+    "priority": "High",
+    "text": "The system shall log notification delivery status."
+  },
+  {
+    "id": "REQ-011",
+    "category": "Reports",
+    "priority": "Critical",
+    "text": "The system shall edit reading within one hour."
+  },
+  {
+    "id": "REQ-012",
+    "category": "Compliance",
+    "priority": "Low",
+    "text": "The system shall support two-factor authentication."
+  },
+  {
+    "id": "REQ-013",
+    "category": "Roles",
+    "priority": "Medium",
+    "text": "The system shall retain patient data for seven years."
+  },
+  {
+    "id": "REQ-014",
+    "category": "Dashboard",
+    "priority": "High",
+    "text": "The system shall display audit log."
+  },
+  {
+    "id": "REQ-015",
+    "category": "Audit",
+    "priority": "Critical",
+    "text": "The system shall implement role-based access control."
+  },
+  {
+    "id": "REQ-016",
+    "category": "Authentication",
+    "priority": "Low",
+    "text": "The system shall search historical readings."
+  },
+  {
+    "id": "REQ-017",
+    "category": "Patient",
+    "priority": "Medium",
+    "text": "The system shall allow profile updates."
+  },
+  {
+    "id": "REQ-018",
+    "category": "Alerts",
+    "priority": "High",
+    "text": "The system shall generate monthly reports."
+  },
+  {
+    "id": "REQ-019",
+    "category": "Reports",
+    "priority": "Critical",
+    "text": "The system shall send reminder notifications."
+  },
+  {
+    "id": "REQ-020",
+    "category": "Compliance",
+    "priority": "Low",
+    "text": "The system shall encrypt sensitive data."
+  },
+  {
+    "id": "REQ-021",
+    "category": "Roles",
+    "priority": "Medium",
+    "text": "The system shall maintain session timeout."
+  },
+  {
+    "id": "REQ-022",
+    "category": "Dashboard",
+    "priority": "High",
+    "text": "The system shall support dark mode preference."
+  },
+  {
+    "id": "REQ-023",
+    "category": "Audit",
+    "priority": "Critical",
+    "text": "The system shall record failed login attempts."
+  },
+  {
+    "id": "REQ-024",
+    "category": "Authentication",
+    "priority": "Low",
+    "text": "The system shall track consent history."
+  },
+  {
+    "id": "REQ-025",
+    "category": "Patient",
+    "priority": "Medium",
+    "text": "The system shall archive inactive accounts."
+  },
+  {
+    "id": "REQ-026",
+    "category": "Alerts",
+    "priority": "High",
+    "text": "The system shall support multilingual interface."
+  },
+  {
+    "id": "REQ-027",
+    "category": "Reports",
+    "priority": "Critical",
+    "text": "The system shall record API audit events."
+  },
+  {
+    "id": "REQ-028",
+    "category": "Compliance",
+    "priority": "Low",
+    "text": "The system shall allow administrators to disable accounts."
+  },
+  {
+    "id": "REQ-029",
+    "category": "Roles",
+    "priority": "Medium",
+    "text": "The system shall maintain change history."
+  },
+  {
+    "id": "REQ-030",
+    "category": "Dashboard",
+    "priority": "High",
+    "text": "The system shall validate mandatory fields."
+  }
+]
