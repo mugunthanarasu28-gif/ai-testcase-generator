@@ -44,6 +44,32 @@ def get_selection_by_id(
         )
 
     return selection_to_response(selection)
+def get_selection_requirements(
+    db: Session,
+    selection_id: int,
+):
+    selection = (
+        db.query(Selection)
+        .filter(Selection.id == selection_id)
+        .first()
+    )
+
+    if selection is None:
+        raise HTTPException(
+            status_code=404,
+            detail="Selection not found."
+        )
+
+    return [
+        {
+            "id": item.requirement.id,
+            "text": item.requirement.text,
+            "category": item.requirement.category,
+            "priority": item.requirement.priority,
+        }
+        for item in selection.requirements
+    ]
+
 
     # Validate all requirement IDs
     requirements = (

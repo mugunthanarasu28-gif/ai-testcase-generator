@@ -2,7 +2,6 @@ from sqlalchemy import Column, Integer, String, ForeignKey
 from sqlalchemy.orm import relationship
 
 from app.database.database import Base
-from app.models.requirement import Requirement
 
 
 class SelectionRequirement(Base):
@@ -24,5 +23,8 @@ class SelectionRequirement(Base):
         "Selection",
         back_populates="requirements"
     )
+
+    requirement = relationship(
+        "Requirement"
+    )
     
-requirement = relationship("Requirement")
