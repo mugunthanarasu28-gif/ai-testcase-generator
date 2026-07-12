@@ -200,54 +200,7 @@ http://127.0.0.1:8000/docs
 - GET `/coverage-report`
 
 ---
----
 
-# Application Screenshots
-
-## 1. Swagger API Documentation
-
-The project exposes all REST endpoints through FastAPI's interactive Swagger UI, making it easy to test every API directly from the browser.
-
-![Swagger UI](screenshots/swagger-home.png)
-
----
-
-## 2. Requirement Selection API
-
-Users can create a requirement selection by providing a name and a list of requirement IDs. These selections are later used for AI-powered test case generation.
-
-![Selection API](screenshots/selection-api.png)
-
----
-
-## 3. AI Test Case Generation
-
-The application sends the selected software requirements to the Groq LLM and automatically generates structured software test cases, including titles, preconditions, execution steps, expected results, and priorities.
-
-![Generated Test Cases](screenshots/testcase-generation.png)
-
----
-
-## 4. Coverage Report
-
-The Coverage Report API summarizes the traceability between requirements and generated test cases. It reports:
-
-- Total requirements
-- Covered requirements
-- Uncovered requirements
-- Test case counts grouped by category
-
-![Coverage Report](screenshots/coverage-report.png)
-
----
-
-## 5. SQLite Database
-
-The backend stores imported requirements, user selections, selection mappings, and generated AI test cases in a SQLite database using SQLAlchemy ORM.
-
-![Database](screenshots/database.png)
-
----
 ## Database Schema
 
 The project uses four primary tables:
