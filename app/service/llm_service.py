@@ -4,7 +4,10 @@ from app.utils.settings import settings
 import json
 
 from app.utils.prompt_builder import build_testcase_prompt
+from app.utils.logger import logger
 
+logger.info("Sending request to Groq")
+logger.info("Received response from Groq")
 client = Groq(
     api_key=settings.GROQ_API_KEY
 )
@@ -31,6 +34,7 @@ def generate_test_cases(requirements: list):
     """
     Generate structured test cases using Groq.
     """
+
 
     prompt = build_testcase_prompt(requirements)
 

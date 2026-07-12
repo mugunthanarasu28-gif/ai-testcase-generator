@@ -3,9 +3,9 @@ from sqlalchemy import func
 
 from app.models.requirement import Requirement
 from app.models.testcase import TestCase
-
-
+from app.utils.logger import logger
 def get_coverage_report(db: Session):
+    logger.info("Generating coverage report")
 
     total_requirements = db.query(Requirement).count()
 
@@ -59,7 +59,7 @@ def get_coverage_report(db: Session):
         "covered_requirements": covered,
         "uncovered_requirements": uncovered,
         "coverage_percent": (
-            len(covered) / total_requirements * 100
+            (len(covered) / total_requirements * 100)
             if total_requirements else 0
         ),
         "testcases_per_requirement": [
@@ -77,3 +77,15 @@ def get_coverage_report(db: Session):
             for cat, count in category_counts
         ]
     }
+
+    # log the computed coverage
+    try:
+        coverage_percent = (
+            (len(covered) / total_requirements * 100)
+            if total_requirements else 0
+        )
+        logger.info(f"Coverage generated successfully ({coverage_percent:.2f}%)")
+    except Exception:
+        # avoid crashing the service due to logging
+        logger.exception("Failed to log coverage percent")
+        

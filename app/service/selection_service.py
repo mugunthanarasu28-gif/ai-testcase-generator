@@ -5,14 +5,20 @@ from app.models.selection import Selection
 from app.models.selection_requirement import SelectionRequirement
 from app.models.requirement import Requirement
 
+from app.schemas import selection
 from app.schemas.selection import SelectionCreate
 from app.utils.mapper import selection_to_response
+from app.utils.logger import logger
+
 
 
 def create_selection(
     db: Session,
     selection_data: SelectionCreate,
+    
 ):
+    logger.info(f"Creating selection: {selection_data.name}")
+    logger.info(f"Selection created successfully with ID {selection.id}")
     """
     Create a new selection and associate it with existing requirements.
     """

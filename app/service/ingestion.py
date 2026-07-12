@@ -1,6 +1,8 @@
 import json
 
 from app.models.requirement import Requirement
+from app.utils.logger import logger
+
 
 
 def load_requirements(db, json_path):
@@ -9,7 +11,10 @@ def load_requirements(db, json_path):
 
     # Avoid duplicate loading
     if db.query(Requirement).first():
-        print("Requirements already loaded.")
+        logger.info("Loading requirements from JSON")
+        logger.info(f"Loaded {len(requirements)} requirements into database")
+        
+
         return
 
     for req in requirements:
